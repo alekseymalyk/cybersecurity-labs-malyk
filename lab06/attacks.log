@@ -1,0 +1,3 @@
+Підозрілий ввід: ' OR '1'='1
+Підозрілий ввід: ' UNION SELECT login, password FROM users --
+Підозрілий ввід: '; DROP TABLE students; --
